@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>量子產業推動辦公室｜廠商訪談資料提交 SOP</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+
+  :root {
+    --navy:    #0D1B2A;
+    --teal:    #00B4D8;
+    --lteal:   #90E0EF;
+    --gold:    #E9C46A;
+    --red:     #E63946;
+    --green:   #2DC653;
+    --orange:  #F4A261;
+    --lgray:   #F0F4F8;
+    --mgray:   #B0BEC5;
+    --dgray:   #37474F;
+    --white:   #FFFFFF;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Sans TC', 'Arial', sans-serif;
+    font-size: 13px;
+    color: var(--dgray);
+    background: #EEF2F7;
+    padding: 24px 16px 48px;
+  }
+
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  }
+
+  /* ── HEADER ── */
+  .doc-header {
+    background: var(--navy);
+    padding: 28px 36px 22px;
+    position: relative;
+  }
+  .doc-header .label {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--lteal);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  .doc-header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+  .doc-header .sub {
+    font-size: 11px;
+    color: var(--mgray);
+    margin-top: 6px;
+  }
+  .doc-header .badge-row {
+    display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 10px; font-weight: 500; padding: 3px 10px;
+    border-radius: 20px; letter-spacing: 0.04em;
+  }
+  .badge-teal   { background: rgba(0,180,216,0.18); color: var(--lteal); border: 1px solid rgba(0,180,216,0.35); }
+  .badge-gold   { background: rgba(233,196,106,0.18); color: var(--gold); border: 1px solid rgba(233,196,106,0.35); }
+  .badge-red    { background: rgba(230,57,70,0.15); color: #FF6B74; border: 1px solid rgba(230,57,70,0.3); }
+
+  /* ── ALERT BOX ── */
+  .alert {
+    margin: 20px 28px 0;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.7;
+    display: flex; gap: 10px; align-items: flex-start;
+  }
+  .alert-red   { background: #FFF0F1; border-left: 4px solid var(--red); }
+  .alert-teal  { background: #E8F8FC; border-left: 4px solid var(--teal); }
+  .alert-gold  { background: #FFFBEE; border-left: 4px solid var(--gold); }
+  .alert .icon { font-size: 16px; margin-top: 1px; flex-shrink: 0; }
+  .alert strong { display: block; font-size: 12px; margin-bottom: 2px; }
+
+  /* ── BODY CONTENT ── */
+  .content { padding: 24px 28px 36px; }
+
+  /* ── SECTION ── */
+  .section { margin-bottom: 28px; }
+  .sec-head {
+    display: flex; align-items: center; gap: 10px;
+    border-bottom: 2px solid var(--navy);
+    padding-bottom: 7px; margin-bottom: 14px;
+  }
+  .sec-num {
+    background: var(--navy); color: var(--white);
+    font-size: 11px; font-weight: 700;
+    width: 24px; height: 24px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .sec-title {
+    font-size: 14px; font-weight: 700; color: var(--navy);
+  }
+  .sec-subtitle {
+    font-size: 11px; color: var(--mgray); margin-left: auto;
+  }
+
+  /* ── METHOD CARDS ── */
+  .method-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+  .method-card {
+    border: 1.5px solid var(--mgray);
+    border-radius: 10px; padding: 14px 16px;
+    position: relative; overflow: hidden;
+  }
+  .method-card.primary { border-color: var(--teal); }
+  .method-card .card-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    padding: 2px 8px; border-radius: 12px; margin-bottom: 8px;
+    display: inline-block;
+  }
+  .tag-teal { background: rgba(0,180,216,0.12); color: #0097B8; }
+  .tag-navy { background: rgba(13,27,42,0.08); color: var(--navy); }
+  .method-card h3 { font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+  .method-card p  { font-size: 11.5px; color: var(--dgray); line-height: 1.65; }
+  .method-card .card-link {
+    display: inline-block; margin-top: 8px;
+    font-size: 11px; color: var(--teal);
+    text-decoration: none; border-bottom: 1px solid var(--lteal);
+    word-break: break-all;
+  }
+
+  /* ── FIELD TABLE ── */
+  .field-table { width: 100%; border-collapse: collapse; font-size: 12px; margin-bottom: 16px; }
+  .field-table thead tr { background: var(--navy); }
+  .field-table thead th {
+    color: var(--white); font-weight: 600; font-size: 11px;
+    padding: 8px 12px; text-align: left;
+  }
+  .field-table tbody tr:nth-child(even) { background: var(--lgray); }
+  .field-table tbody tr:hover { background: #DFF0F8; }
+  .field-table td { padding: 8px 12px; border-bottom: 1px solid #E0E7EF; vertical-align: top; line-height: 1.55; }
+  .field-table td:first-child { font-weight: 600; white-space: nowrap; color: var(--navy); }
+  .req  { color: var(--red);   font-weight: 700; font-size: 10px; }
+  .opt  { color: var(--teal);  font-weight: 700; font-size: 10px; }
+  .new  { color: var(--orange);font-weight: 700; font-size: 10px; }
+
+  /* ── COVERAGE TABLE ── */
+  .cov-table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  .cov-table thead tr { background: var(--navy); }
+  .cov-table thead th { color: var(--white); font-size: 11px; padding: 7px 10px; text-align: center; }
+  .cov-table td { padding: 7px 10px; border-bottom: 1px solid #E0E7EF; text-align: center; vertical-align: middle; }
+  .cov-table tbody tr:nth-child(even) { background: var(--lgray); }
+  .cov-table td:first-child { text-align: left; font-weight: 500; color: var(--navy); }
+  .c-yes  { color: #1A9B4B; font-size: 15px; }
+  .c-part { color: var(--orange); font-size: 13px; }
+  .c-no   { color: var(--red);    font-size: 15px; }
+
+  /* ── STEP LIST ── */
+  .step-list { list-style: none; }
+  .step-list li {
+    display: flex; gap: 12px; align-items: flex-start;
+    padding: 10px 0; border-bottom: 1px dashed #DDE3EA;
+  }
+  .step-list li:last-child { border-bottom: none; }
+  .step-num {
+    background: var(--teal); color: var(--white);
+    font-size: 11px; font-weight: 700;
+    width: 22px; height: 22px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; margin-top: 1px;
+  }
+  .step-list .step-body { flex: 1; }
+  .step-list .step-body strong { font-size: 12.5px; color: var(--navy); display: block; margin-bottom: 2px; }
+  .step-list .step-body span { font-size: 11.5px; line-height: 1.6; }
+
+  /* ── TAG PILLS ── */
+  .pill {
+    display: inline-block; font-size: 10px; padding: 2px 8px;
+    border-radius: 12px; margin: 2px 2px 2px 0;
+    border: 1px solid var(--mgray); color: var(--dgray);
+    background: var(--lgray);
+  }
+  .pill-red    { background: #FFF0F1; border-color: #FFB3B8; color: #C0392B; }
+  .pill-green  { background: #EDFAF1; border-color: #A8E6BE; color: #1A9B4B; }
+  .pill-orange { background: #FFF8EE; border-color: #FFD5A0; color: #C0651A; }
+
+  /* ── CHECKLIST ── */
+  .checklist { list-style: none; }
+  .checklist li {
+    display: flex; gap: 8px; align-items: flex-start;
+    font-size: 12px; padding: 5px 0; line-height: 1.6;
+  }
+  .checklist li::before {
+    content: '□'; font-size: 14px; color: var(--teal); flex-shrink: 0;
+  }
+
+  /* ── TIPS ── */
+  .tip {
+    background: var(--lgray); border-radius: 8px;
+    padding: 12px 14px; font-size: 11.5px;
+    line-height: 1.7; margin-top: 12px;
+  }
+  .tip strong { color: var(--navy); }
+
+  /* ── FOOTER ── */
+  .doc-footer {
+    background: var(--navy); padding: 14px 28px;
+    font-size: 10px; color: var(--mgray);
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 4px;
+  }
+  .doc-footer span { color: var(--lteal); }
+
+  /* ── PRINT ── */
+  @media print {
+    body { background: white; padding: 0; }
+    .page { box-shadow: none; border-radius: 0; }
+    .alert, .method-card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="doc-header">
+    <div class="label">Quantum Industry Promotion Office｜Internal SOP</div>
+    <h1>廠商訪談資料提交 SOP<br>團隊作業指引</h1>
+    <div class="sub">量子產業推動辦公室｜Database 建檔標準作業程序　版本 v1.0　2026-05</div>
+    <div class="badge-row">
+      <span class="badge badge-red">⚠ 訪談後 3 個工作日內完成提交</span>
+
+      <span class="badge badge-gold">資料統一彙整：量子推動辦公室</span>
+    </div>
+  </div>
+
+  <div class="alert alert-red" style="margin-top:20px; margin-left:28px; margin-right:28px;">
+    <span class="icon">🎯</span>
+    <div>
+      <strong>為什麼需要這份 SOP？</strong>
+      量子推動辦公室的訪談任務分散在不同團隊執行，為確保資料庫完整性與跨團隊可查詢性，
+      每一場訪談的原始資料必須依統一格式提交。<br>
+      <strong>資料不完整 = 無法建檔 = 媒合機會流失。</strong>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- SECTION 1: 兩種提交方式 -->
+    <div class="section">
+      <div class="sec-head">
+        <div class="sec-num">1</div>
+        <div class="sec-title">提交方式總覽</div>
+        <div class="sec-subtitle">二擇一，擇優選用</div>
+      </div>
+
+      <div class="method-cards">
+        <div class="method-card primary">
+          <div class="card-tag tag-teal">方式 A｜建議優先</div>
+          <h3>📋 填寫線上訪談問卷</h3>
+          <p>訪談後 3 個工作日內，由訪談人直接填寫 Google 問卷。欄位對應資料庫格式，填寫完成即可直接建檔。</p>
+          <a class="card-link" href="https://docs.google.com/forms/d/e/1FAIpQLSd3SaOLzan_zOndCuAz6NAPhMhm9qv__r27_1QfXhauvIcCEA/viewform" target="_blank">
+            → 開啟訪談問卷
+          </a>
+        </div>
+        <div class="method-card">
+          <div class="card-tag tag-navy">方式 B｜備選方案</div>
+          <h3>🎙 提供錄音檔 + 基本資料表</h3>
+          <p>若無法即時填寫問卷，可提供訪談錄音檔，並附上下方「基本資料速填表」（見第 3 節），由推動辦協助建檔。</p>
+          <p style="margin-top:8px; font-size:11px; color:#888;">注意：錄音檔須清晰可辨，且<strong style="color:var(--red)">務必同時附上基本資料表</strong>，缺一不可。</p>
+        </div>
+      </div>
+
+      <div class="alert alert-gold">
+        <span class="icon">💡</span>
+        <div>
+          <strong>建議優先使用方式 A</strong>
+          問卷格式已對齊資料庫六大區塊，填完等同建檔完成，推動辦無需二次整理。方式 B 因需人工謄寫，可能延遲 1~2 個工作日入庫，時間緊迫案件（如 D-Wave 案）請務必優先使用方式 A。
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: 問卷對應資料庫欄位落差分析 -->
+    <div class="section">
+      <div class="sec-head">
+        <div class="sec-num">2</div>
+        <div class="sec-title">問卷 vs 資料庫欄位落差分析</div>
+        <div class="sec-subtitle">問卷已涵蓋 ✅ ／需補充 ⚠ ／問卷未涵蓋 ❌</div>
+      </div>
+
+      <p style="font-size:12px; margin-bottom:12px; color:var(--dgray);">
+        問卷已覆蓋大部分資料庫欄位，但以下欄位<strong style="color:var(--red)">在問卷中缺漏或不足</strong>，需透過「補充資料表」（第 3 節）額外提供。
+      </p>
+
+      <table class="cov-table">
+        <thead>
+          <tr>
+            <th style="text-align:left; width:34%">資料庫欄位</th>
+            <th>問卷涵蓋</th>
+            <th style="width:40%; text-align:left;">說明 / 補充要求</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>訪談日期</td><td><span class="c-yes">✅</span></td><td>問卷已有（格式 YYYYMMDD）</td></tr>
+          <tr><td>訪談人單位／姓名</td><td><span class="c-yes">✅</span></td><td>問卷已有，但僅單一欄位</td></tr>
+          <tr><td>接訪人員（所別＋姓名＋職稱）</td><td><span class="c-no">❌</span></td><td>⚠ 問卷僅有「訪談人單位/姓名」，<strong>無法列出所有出席人員</strong>。需補充完整名單（格式：所別｜姓名 職稱）</td></tr>
+          <tr><td>公司全名</td><td><span class="c-yes">✅</span></td><td>問卷已有</td></tr>
+          <tr><td>統一編號</td><td><span class="c-yes">✅</span></td><td>問卷已有（資料庫建議新增此欄）</td></tr>
+          <tr><td>英文名稱／縮寫</td><td><span class="c-no">❌</span></td><td>⚠ 問卷無此欄，需補充（尤其外資或國際廠商）</td></tr>
+          <tr><td>訪談代表姓名</td><td><span class="c-yes">✅</span></td><td>問卷已有</td></tr>
+          <tr><td>訪談代表部門</td><td><span class="c-yes">✅</span></td><td>問卷已有</td></tr>
+          <tr><td>訪談代表職稱</td><td><span class="c-yes">✅</span></td><td>問卷已有</td></tr>
+          <tr><td>訪談代表電話／Email</td><td><span class="c-yes">✅</span></td><td>問卷已有（資料庫目前未收錄，建議補充）</td></tr>
+          <tr><td>資本額與股東結構</td><td><span class="c-no">❌</span></td><td>⚠ 問卷無此欄，需補充（上市/非上市、主要股東）</td></tr>
+          <tr><td>公司產品類別</td><td><span class="c-yes">✅</span></td><td>問卷已有（8選項含Other）</td></tr>
+          <tr><td>訪談主題類別</td><td><span class="c-yes">✅</span></td><td>問卷已有（9選項含Other）</td></tr>
+          <tr><td>核心技術與應用說明</td><td><span class="c-part">⚠</span></td><td>可從「公司既有市場概述」欄萃取，但建議訪談人主動補充技術細節</td></tr>
+          <tr><td>量子領域實績</td><td><span class="c-part">⚠</span></td><td>可從「需求描述」欄部分萃取，建議明確填寫現有量子客戶與產品</td></tr>
+          <tr><td>主要量子客戶／合作時長</td><td><span class="c-no">❌</span></td><td>⚠ 問卷無此欄，需補充</td></tr>
+          <tr><td>廠商痛點（逐條）</td><td><span class="c-yes">✅</span></td><td>對應「3-1. 業者/產業主要痛點」</td></tr>
+          <tr><td>需求描述</td><td><span class="c-yes">✅</span></td><td>對應「3-2. 需求描述」</td></tr>
+          <tr><td>目前解決方案</td><td><span class="c-yes">✅</span></td><td>對應「3-3. 目前解決方案」</td></tr>
+          <tr><td>推動辦對應行動</td><td><span class="c-yes">✅</span></td><td>對應「4-1. 合作潛力評估」＋「4-2. 技術支援評估」</td></tr>
+          <tr><td>介接資源（媒合需求）</td><td><span class="c-yes">✅</span></td><td>對應「4-4. 介接其他資源」</td></tr>
+          <tr><td>成果潛力分級</td><td><span class="c-yes">✅</span></td><td>對應「5-1. 成果潛力分級」（第一/二/三級）</td></tr>
+          <tr><td>後續追蹤行動</td><td><span class="c-yes">✅</span></td><td>對應「5-2. 後續追蹤行動項目」</td></tr>
+          <tr><td>負責人員／預計完成日</td><td><span class="c-yes">✅</span></td><td>對應「5-3. 負責人員/預計完成日期」</td></tr>
+          <tr><td>聯盟參與意願</td><td><span class="c-yes">✅</span></td><td>對應「Q1. 聯盟參與意願」</td></tr>
+          <tr><td>廠商希望扮演的聯盟角色</td><td><span class="c-yes">✅</span></td><td>對應「Q2. 聯盟角色」（資料庫目前未收錄，建議補充）</td></tr>
+          <tr><td>聯盟建議或補充說明</td><td><span class="c-yes">✅</span></td><td>對應「Q3. 補充說明」</td></tr>
+          <tr><td>NDA 狀態</td><td><span class="c-no">❌</span></td><td>⚠ 問卷無此欄，需補充（若有簽署請標注）</td></tr>
+          <tr><td>下次追蹤日期</td><td><span class="c-part">⚠</span></td><td>可從「5-3. 預計完成日期」推算，建議明確填寫</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- SECTION 3: 補充資料速填表 -->
+    <div class="section">
+      <div class="sec-head">
+        <div class="sec-num">3</div>
+        <div class="sec-title">補充資料速填表</div>
+        <div class="sec-subtitle">問卷未涵蓋欄位｜方式 A 填完問卷後補填 / 方式 B 隨錄音檔一併提交</div>
+      </div>
+
+      <div class="alert alert-teal" style="margin: 0 0 14px 0;">
+        <span class="icon">📌</span>
+        <div>
+          <strong>提交方式</strong>
+          將此表以 Email 或 Teams 訊息傳送至量子推動辦公室，主旨格式：<br>
+          <code style="background:#DFF0F8; padding:2px 6px; border-radius:4px; font-size:11px;">
+            【訪談補充】YYYYMMDD_廠商名稱_訪談人姓名
+          </code>
+        </div>
+      </div>
+
+      <table class="field-table">
+        <thead>
+          <tr>
+            <th style="width:26%">欄位名稱</th>
+            <th style="width:8%">必要性</th>
+            <th>填寫說明與範例</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>本案所有出席人員名單</td>
+            <td><span class="req">※ 必填</span></td>
+            <td>
+              列出<strong>所有</strong>出席的法人端人員（不只訪談人自己）<br>
+              格式：所別｜姓名 職稱，每人一行<br>
+              <span style="color:#888; font-size:11px;">例：電光所｜傅毅耕 主任　/ 電光所｜蔡典玲 專案副組長</span>
+            </td>
+          </tr>
+          <tr>
+            <td>廠商英文名稱／縮寫</td>
+            <td><span class="req">※ 必填</span></td>
+            <td>
+              公司英文全名及常用縮寫<br>
+              <span style="color:#888; font-size:11px;">例：Hon Hai Precision Industry Co., Ltd.（Foxconn）</span>
+            </td>
+          </tr>
+          <tr>
+            <td>資本額與股東結構</td>
+            <td><span class="req">※ 必填</span></td>
+            <td>
+              上市/非上市、主要股東或母公司<br>
+              <span style="color:#888; font-size:11px;">例：NYSE上市（QBTS）／非上市，達邁科技與荒川化學合資</span>
+            </td>
+          </tr>
+          <tr>
+            <td>主要量子客戶／合作對象</td>
+            <td><span class="req">※ 必填</span></td>
+            <td>
+              量子領域主要客戶、合作廠商、合作時長<br>
+              <span style="color:#888; font-size:11px;">例：Bluefors（芬蘭），合作近兩年 / 尚無量子客戶（評估中）</span>
+            </td>
+          </tr>
+          <tr>
+            <td>NDA 簽署狀態</td>
+            <td><span class="opt">建議填</span></td>
+            <td>
+              是否已簽署 NDA，若有請標注簽署日期與範圍<br>
+              <span style="color:#888; font-size:11px;">例：未簽署 / 已簽署（2026-05-11，涵蓋技術規格討論）</span>
+            </td>
+          </tr>
+          <tr>
+            <td>廠商代表聯絡方式</td>
+            <td><span class="opt">建議填</span></td>
+            <td>
+              若問卷中廠商未填電話／Email，請由訪談人補充<br>
+              <span style="color:#888; font-size:11px;">格式：姓名｜電話｜Email</span>
+            </td>
+          </tr>
+          <tr>
+            <td>廠商希望在聯盟扮演的角色</td>
+            <td><span class="opt">建議填</span></td>
+            <td>
+              技術提供者／應用驗證場域／供應鏈整合商／資金投入者／國際連結橋梁<br>
+              <span style="color:#888; font-size:11px;">（對應問卷 Q2，若問卷已填可略）</span>
+            </td>
+          </tr>
+          <tr>
+            <td>訪談大綱摘要（方式B專用）</td>
+            <td><span class="new">B必填</span></td>
+            <td>
+              提供錄音檔時須附上訪談大綱，協助辨識段落。可參照問卷區段結構：<br>
+              ①基本資料 → ②訪談主題 → ③公司需求現況 → ④合作潛力 → ⑤後續追蹤 → ⑥聯盟意願<br>
+              <span style="color:#888; font-size:11px;">注意：錄音檔請確認音質清晰，並標注各段落討論主題的時間戳（可選填）</span>
+            </td>
+          </tr>
+          <tr>
+            <td>其他補充備註</td>
+            <td><span class="opt">選填</span></td>
+            <td>
+              訪談中有特殊狀況、敏感資訊、尚待確認事項等<br>
+              <span style="color:#888; font-size:11px;">例：廠商要求不公開財務資料 / 某技術細節待下次會議確認</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- SECTION 4: 作業流程 -->
+    <div class="section">
+      <div class="sec-head">
+        <div class="sec-num">4</div>
+        <div class="sec-title">標準作業流程</div>
+        <div class="sec-subtitle">訪談前 → 訪談中 → 訪談後</div>
+      </div>
+
+      <ul class="step-list">
+        <li>
+          <div class="step-num">前</div>
+          <div class="step-body">
+            <strong>訪談前確認出席名單</strong>
+            <span>確認所有出席的法人端人員姓名、所別、職稱，於訪談後填入補充表。若為多所別聯合訪談（如 D-Wave 案），由<strong>主辦所</strong>負責統一彙整提交。</span>
+          </div>
+        </li>
+        <li>
+          <div class="step-num">中</div>
+          <div class="step-body">
+            <strong>訪談中確認廠商基本資料</strong>
+            <span>請務必向廠商確認：公司英文名稱／統一編號／訪談代表聯絡方式（電話、Email）。這些是問卷必填欄位，現場確認可避免事後補件。</span>
+          </div>
+        </li>
+        <li>
+          <div class="step-num">後</div>
+          <div class="step-body">
+            <strong>3 個工作日內提交（問卷 + 補充表）</strong>
+            <span>
+              <span class="pill pill-green">方式A</span> 填寫問卷 → Email 補充表給推動辦<br>
+              <span class="pill pill-orange">方式B</span> Email 錄音檔 + 補充表（含訪談大綱）給推動辦<br>
+              主旨格式：<code style="background:#EEF2F7; padding:1px 5px; border-radius:3px;">【訪談補充】YYYYMMDD_廠商名稱_訪談人姓名</code>
+            </span>
+          </div>
+        </li>
+        <li>
+          <div class="step-num">建</div>
+          <div class="step-body">
+            <strong>推動辦確認建檔（1~2 工作日）</strong>
+            <span>推動辦收到資料後，完成資料庫四大工作表更新（訪談總覽、詳細記錄、痛點矩陣、媒合追蹤），並以 Email 回覆確認，附上案件編號（QVC-YYYY-NNN）。</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- SECTION 5: 建議新增欄位 -->
+    <div class="section">
+      <div class="sec-head">
+        <div class="sec-num">5</div>
+        <div class="sec-title">資料庫優化建議</div>
+        <div class="sec-subtitle">問卷有收但資料庫尚未欄位化的資訊</div>
+      </div>
+
+      <p style="font-size:12px; margin-bottom:12px;">以下欄位目前問卷已在收集，建議同步新增至資料庫以發揮最大價值：</p>
+
+      <table class="field-table">
+        <thead>
+          <tr><th>建議新增欄位</th><th>來源</th><th>建議用途</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>統一編號</td>
+            <td>問卷已收</td>
+            <td>唯一識別碼，避免同公司重複建檔；可串接工商資料庫</td>
+          </tr>
+          <tr>
+            <td>廠商代表 Email／電話</td>
+            <td>問卷已收</td>
+            <td>媒合時直接聯絡；避免每次透過訪談人轉達</td>
+          </tr>
+          <tr>
+            <td>廠商希望的聯盟角色</td>
+            <td>問卷 Q2</td>
+            <td>聯盟組成規劃依據；快速辨識技術提供者 vs 應用場域</td>
+          </tr>
+          <tr>
+            <td>成果潛力分級（第一/二/三級）</td>
+            <td>問卷 5-1</td>
+            <td>量化評估指標；協助推動辦優先資源分配</td>
+          </tr>
+          <tr>
+            <td>計畫技術支援匹配度</td>
+            <td>問卷 4-2</td>
+            <td>高度匹配／部分匹配／不匹配／結案；快速篩選合作優先序</td>
+          </tr>
+          <tr>
+            <td>NDA 狀態</td>
+            <td>補充表</td>
+            <td>涉密資訊管控；聯盟分組討論前確認保密協議狀態</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="tip">
+        <strong>💡 進階建議：</strong>
+        若問卷連接至 Google Sheets，可設定自動通知推動辦（新回應通知），並透過 Apps Script 自動產生案件編號，進一步減少人工作業。
+        有意推動可告知推動辦，評估是否納入下一版 SOP。
+      </div>
+    </div>
+
+    <!-- SECTION 6: 快速檢查清單 -->
+    <div class="section">
+      <div class="sec-head">
+        <div class="sec-num">6</div>
+        <div class="sec-title">提交前快速確認清單</div>
+        <div class="sec-subtitle">每次提交前自查</div>
+      </div>
+
+      <ul class="checklist">
+        <li>問卷已填寫，或錄音檔已準備（音質清晰）</li>
+        <li>補充表已填寫：<strong>所有出席人員名單</strong>（所別｜姓名 職稱）</li>
+        <li>補充表已填寫：<strong>廠商英文名稱／縮寫</strong></li>
+        <li>補充表已填寫：<strong>資本額與股東結構</strong>（上市/非上市）</li>
+        <li>補充表已填寫：<strong>主要量子客戶或合作對象</strong>（或填「尚無」）</li>
+        <li>廠商代表聯絡方式（Email／電話）已取得或標注「未取得」</li>
+        <li>NDA 狀態已確認並標注</li>
+        <li>方式 B 額外確認：訪談大綱已附上</li>
+        <li>Email 主旨格式正確：<code style="background:#EEF2F7; padding:1px 5px; border-radius:3px;">【訪談補充】YYYYMMDD_廠商名稱_訪談人姓名</code></li>
+        <li>在訪談後 <strong>3 個工作日內</strong>完成提交</li>
+      </ul>
+    </div>
+
+  </div><!-- /content -->
+
+  <div class="doc-footer">
+    <span>量子產業推動辦公室｜Quantum Industry Promotion Office</span>
+    <span>SOP v1.0　2026-05　本文件如有異動，以推動辦公室最新版本為準</span>
+  </div>
+
+</div>
+</body>
+</html>
